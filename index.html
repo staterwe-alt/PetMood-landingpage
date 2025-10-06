@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetMood - AI-Powered Pet Wellness Tracker</title>
+    <meta name="description" content="Monitor your pet's mood, behavior, and wellness with AI-driven insights. Get personalized care recommendations and preventive health monitoring.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="PetMood home">
+                <i class="fas fa-heart" aria-hidden="true"></i>
+                <span>PetMood</span>
+            </a>
+            <ul class="nav-menu" role="menubar">
+                <li class="nav-item" role="none">
+                    <a href="#features" class="nav-link" role="menuitem">Features</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#how-it-works" class="nav-link" role="menuitem">How It Works</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#pricing" class="nav-link" role="menuitem">Pricing</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+                </li>
+            </ul>
+            <button class="nav-toggle" id="mobile-menu" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Your Pet's Wellness, <br>
+                    <span class="gradient-text">Powered by AI</span>
+                </h1>
+                <p class="hero-description">
+                    Monitor your pet's mood, behavior, and wellness with intelligent AI insights. 
+                    Get personalized care recommendations and stay ahead of health issues.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" aria-label="Start your 14-day free trial">
+                        <i class="fas fa-mobile-alt" aria-hidden="true"></i>
+                        Start Free Trial
+                    </button>
+                    <button class="btn btn-secondary" aria-label="Watch product demo video">
+                        <i class="fas fa-play" aria-hidden="true"></i>
+                        Watch Demo
+                    </button>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>14-Day Free Trial</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-robot"></i>
+                        <span>AI-Powered Insights</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-calendar-check"></i>
+                        <span>Weekly Health Checks</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="app-preview">
+                            <div class="app-header">
+                                <h3>PetMood</h3>
+                                <i class="fas fa-paw"></i>
+                            </div>
+                            <div class="pet-card">
+                                <div class="pet-avatar">🐕</div>
+                                <div class="pet-info">
+                                    <h4>Buddy</h4>
+                                    <p>Golden Retriever</p>
+                                    <div class="mood-indicator happy"></div>
+                                </div>
+                            </div>
+                            <div class="health-stats">
+                                <div class="stat">
+                                    <span>Mood</span>
+                                    <strong>Happy</strong>
+                                </div>
+                                <div class="stat">
+                                    <span>Energy</span>
+                                    <strong>High</strong>
+                                </div>
+                                <div class="stat">
+                                    <span>Appetite</span>
+                                    <strong>Good</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Everything You Need for Pet Wellness</h2>
+                <p>Comprehensive tools powered by advanced AI to keep your furry friends healthy and happy</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Symptom Analyzer</h3>
+                    <p>Describe your pet's behavior and get instant AI insights about possible causes and recommended actions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Mood Tracking</h3>
+                    <p>Daily mood logging with visual analytics showing trends over time to spot behavioral changes early.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Weekly Health Checklists</h3>
+                    <p>Custom checklists based on your pet type with reminders for preventive care and wellness checks.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Personalized Recommendations</h3>
+                    <p>Get tailored advice on diet, exercise, grooming, and enrichment based on your pet's profile and data.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Smart Notifications</h3>
+                    <p>Feeding reminders, vet appointments, and wellness check prompts to keep you on track.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Vet Integration</h3>
+                    <p>Know when to visit a vet with urgency assessments and local veterinary service recommendations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How PetMood Works</h2>
+                <p>Simple steps to better pet health monitoring</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Create Pet Profile</h3>
+                        <p>Add your pet's details including type, breed, age, and upload photos</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Log Daily Observations</h3>
+                        <p>Record mood, behavior, appetite, and any symptoms you notice</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Get AI Insights</h3>
+                        <p>Receive intelligent analysis and personalized recommendations</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Take Action</h3>
+                        <p>Follow recommendations and schedule vet visits when needed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Choose Your Plan</h2>
+                <p>Start with a 14-day free trial, then select the plan that works for you</p>
+            </div>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="plan-header">
+                        <h3>Basic</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">4.99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> One pet profile</li>
+                        <li><i class="fas fa-check"></i> AI symptom analyzer</li>
+                        <li><i class="fas fa-check"></i> Weekly health checklist</li>
+                        <li><i class="fas fa-check"></i> Basic mood tracking</li>
+                        <li><i class="fas fa-check"></i> Push notifications</li>
+                    </ul>
+                    <button class="btn btn-outline">Choose Basic</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Premium</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">9.99</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Unlimited pet profiles</li>
+                        <li><i class="fas fa-check"></i> Advanced AI insights</li>
+                        <li><i class="fas fa-check"></i> Detailed health reports</li>
+                        <li><i class="fas fa-check"></i> Vet chat integration</li>
+                        <li><i class="fas fa-check"></i> Multi-device sync</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                    </ul>
+                    <button class="btn btn-primary">Choose Premium</button>
+                </div>
+            </div>
+            <div class="trial-info">
+                <p><i class="fas fa-gift"></i> All plans include a 14-day free trial with full access</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Give Your Pet the Care They Deserve?</h2>
+                <p>Join thousands of pet owners who trust PetMood for their pet's wellness</p>
+                <button class="btn btn-primary btn-large">
+                    <i class="fas fa-mobile-alt"></i>
+                    Start Your Free Trial Now
+                </button>
+                <div class="cta-features">
+                    <span><i class="fas fa-check"></i> Cancel anytime</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-heart"></i>
+                        <span>PetMood</span>
+                    </div>
+                    <p>AI-powered wellness tracking for happier, healthier pets.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">Download</a></li>
+                        <li><a href="#">API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> hello@petmood.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PetMood. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
